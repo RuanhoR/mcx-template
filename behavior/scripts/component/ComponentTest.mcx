@@ -5,12 +5,11 @@
 </Component>
 <script lang="ts">
 import { ItemComponent } from "@mbler/mcx-component";
-import { component } from "./../config/config.json";
 import icon from "../assets/268.png"
 const item = new ItemComponent({
   id: "demo:test",
   name: "Demo Test",
-  format: component.format,
+  format: "1.26.30",
   components: {}
 });
 item.setName("Demo");
