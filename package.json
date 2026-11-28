@@ -13,8 +13,7 @@
   },
   "type": "module",
   "dependencies": {
-    "@mbler/mcx": "0.0.4-rc.13",
-    "@minecraft/server": "2.0.0"
+    "@mbler/mcx": "0.0.4-rc.13"
   },
   "devDependencies": {
     "@minecraft/server": "2.9.0-beta.1.26.31-stable",
